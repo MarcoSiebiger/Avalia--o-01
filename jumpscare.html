@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width">
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+    <img src="imagens/text.gif" alt="Spooky Site Logo" width="400">
+    <nav>
+        <a href="index.html">Início</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="house.html">Haunted House</a>
+        <a href="jumpscare.html">Jumpscare</a>
+    </nav>
+    <hr>
+    <min>
+        <h1>Jumpscare</h1>
+        <p>Prepare-se para um susto! Clique no botão abaixo para ver um jumpscare assustador.</p>
+        <button id="jumpscareButton">Clique aqui!</button>
+        <div id="jumpscareContainer" style="display: none;">
+            <img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/df62ca76-fe9d-4f61-95c7-1cc81ba43c8c/ddzpnxd-e9275ed4-e635-4eba-8444-061e46a0dcc3.png/v1/fit/w_495,h_686/withered_golden_freddy_jumpscare_png_by_prestonplayz110003_ddzpnxd-375w-2x.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9Njg2IiwicGF0aCI6Ii9mL2RmNjJjYTc2LWZlOWQtNGY2MS05NWM3LTFjYzgxYmE0M2M4Yy9kZHpwbnhkLWU5Mjc1ZWQ0LWU2MzUtNGViYS04NDQ0LTA2MWU0NmEwZGNjMy5wbmciLCJ3aWR0aCI6Ijw9NDk1In1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmltYWdlLm9wZXJhdGlvbnMiXX0.9HGc5OQrZ9LP0_mpNn5YS1Wa5WHJl4rGKKcdBtDtc5c" alt="Jumpscare" width="400">
+        </div>
+        <audio id="jumpscare sound" src="https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/5/56/XSCREAM2.ogg/revision/latest?cb=20140826011809"></audio>
+    </min>
+    <script>
+        const jumpscareButton = document.getElementById('jumpscareButton');
+        const jumpscareContainer = document.getElementById('jumpscareContainer');
+
+        jumpscareButton.addEventListener('click', () => {
+            jumpscareContainer.style.display = 'block';
+            setTimeout(() => {
+                jumpscareContainer.style.display = 'none';
+            }, 16000); // Oculta o jumpscare após 16 segundos
+        });
+        const audio = document.getElementById('jumpscare sound');
+        jumpscareButton.addEventListener('click', () => {
+            audio.play();
+        });
+    </script>
+</body>
+</html>
