@@ -1,0 +1,90 @@
+* {
+    cursor: none;
+}
+
+body:has(#aba-index) {
+    margin: 5px;
+    min-height: 100vh;
+    background-image: url("imagens/halloween-background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+body:has(#aba-sobre) {
+    margin: 5px;
+    min-height: 100vh;
+    background-image: url("imagens/fundo-escuro-de-halloween.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+body:has(#aba-jumpscare) {
+    background-color: black;
+}
+
+body:has(#aba-house) {
+    margin: 5px;
+    min-height: 100vh;
+    background-image: url("imagens/spooky-house.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+p {
+    color: orange;
+}
+
+h1 {
+    color: orangered;
+}
+
+html, body {
+    margin: 5px;
+    padding: 0;
+    height: 100%;
+    overflow: hidden;
+}
+
+.cursor {
+    width: 24px;
+    height: 24px;
+    border: 2px solid #00ffcc;
+    border-radius: 50%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    pointer-events: none;
+    transform: translate(-50%, -50%);
+    transition: width 0.2s, height 0.2s, background-color 0.2s;
+    z-index: 9999;
+}
+
+.cursor.ativo {
+    width: 50px;
+    height: 50px;
+    background-color: rgba(0, 255, 204, 0.2);
+}
+
+footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    box-sizing: border-box;
+    background-color: rgba(125, 125, 125, 0.8);
+    color: #ffffff;
+    text-align: center;
+    padding: 20px;
+}
+
+footer p {
+    color: #00ffcc;
+    text-decoration: none;
+    margin: 0 10px;
+}
